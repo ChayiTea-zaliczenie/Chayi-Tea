@@ -43,10 +43,10 @@ MonoBehaviour:
   Path: Assets/FMOD/FMod_Project_ChayiTea/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639314806891329346
+  lastModified: 639316599723492888
   FileSizes:
   - Name: Desktop
-    Value: 924
+    Value: 968
   Exists: 1
 --- !u!114 &-3770112624348958088
 MonoBehaviour:
@@ -63,10 +63,10 @@ MonoBehaviour:
   Path: Assets/FMOD/FMod_Project_ChayiTea/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639314806891309362
+  lastModified: 639316599723482902
   FileSizes:
   - Name: Desktop
-    Value: 389344
+    Value: 390208
   Exists: 1
 --- !u!114 &-2577138021696992775
 MonoBehaviour:
@@ -93,9 +93,10 @@ MonoBehaviour:
   IsOneShot: 0
   Parameters:
   - {fileID: 3013153135449106572}
+  - {fileID: 2637878943775744068}
   MinDistance: 1
   MaxDistance: 20
-  Length: 7300
+  Length: 7100
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -120,12 +121,42 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4373971724467881854}
   cacheVersion: 131861
-  cacheTime: 639314806891329346
+  cacheTime: 639316599723492888
   SerializableEventsDict:
   - key: event:/Stove
     index: 0
   - key: event:/dishes
     index: 1
+--- !u!114 &2637878943775744068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/dishes/Sliding
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: Sliding
+  StudioPath: 
+  Min: 0
+  Max: 5
+  Default: 0
+  ID:
+    data1: 2553128918
+    data2: 4065702912
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Value A
+  - Value B
+  - Value C
+  - Value D
+  - Value E
+  - Value F
+  Exists: 1
 --- !u!114 &3013153135449106572
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -136,9 +167,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/dishes/Parameter 1
+  m_Name: parameter:/dishes/Mixing
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: Parameter 1
+  Name: Mixing
   StudioPath: 
   Min: 0
   Max: 5
