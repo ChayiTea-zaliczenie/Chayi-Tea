@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{aaf0b11e-8d83-4dc2-89ec-66061a537ec2}">
+		<property name="name">
+			<value>Parameter 2</value>
+		</property>
+		<relationship name="folder">
+			<destination>{208bf514-6b95-4678-a8f9-11a22d1cdcee}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{57bef2a2-2ba3-411b-9d3a-8265b506fb51}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{57bef2a2-2ba3-411b-9d3a-8265b506fb51}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>6</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>tea_add1</value>
+			<value>tea_add2</value>
+			<value>tea_add3</value>
+			<value>tea_add4</value>
+			<value>tea_add5</value>
+			<value>tea_add6</value>
+		</property>
+		<property name="initialValue">
+			<value>4</value>
+		</property>
+	</object>
+</objects>
