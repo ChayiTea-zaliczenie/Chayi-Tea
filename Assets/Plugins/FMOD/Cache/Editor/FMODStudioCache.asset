@@ -43,7 +43,7 @@ MonoBehaviour:
   Path: Assets/FMOD/FMod_Project_ChayiTea/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639321964789269719
+  lastModified: 639326312647774948
   FileSizes:
   - Name: Desktop
     Value: 968
@@ -63,7 +63,7 @@ MonoBehaviour:
   Path: Assets/FMOD/FMod_Project_ChayiTea/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639321964789269719
+  lastModified: 639326312647764948
   FileSizes:
   - Name: Desktop
     Value: 390208
@@ -121,7 +121,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -4373971724467881854}
   cacheVersion: 131861
-  cacheTime: 639321964789269719
+  cacheTime: 639326312647774948
   SerializableEventsDict:
   - key: event:/Stove
     index: 0
