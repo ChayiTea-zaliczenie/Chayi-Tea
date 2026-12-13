@@ -115,7 +115,7 @@
 			<destination>{0fb7a876-23af-434c-9543-7fa3908fdcb0}</destination>
 		</relationship>
 		<relationship name="triggerConditions">
-			<destination>{08be2683-a217-4d4a-82b6-76e5eb8d2788}</destination>
+			<destination>{7b43576d-b3b7-418f-b3db-bc1f1a8bd9f2}</destination>
 		</relationship>
 		<relationship name="sounds">
 			<destination>{0363c9bd-66d7-43a1-b33f-66d9e785ebfe}</destination>
@@ -154,7 +154,7 @@
 			<destination>{5a930ffd-3bbe-4f23-b33e-024939725e83}</destination>
 		</relationship>
 		<relationship name="triggerConditions">
-			<destination>{6c1b574e-9522-4766-b2e0-663a39d9c5b0}</destination>
+			<destination>{0c5a5671-288e-4c61-9eae-0711e12686e9}</destination>
 		</relationship>
 		<relationship name="fadeOutCurve">
 			<destination>{4c0e08e5-ca45-4f08-ba7e-0e9710cb161d}</destination>
@@ -214,15 +214,15 @@
 			<value>7</value>
 		</property>
 	</object>
-	<object class="ParameterCondition" id="{08be2683-a217-4d4a-82b6-76e5eb8d2788}">
+	<object class="ParameterCondition" id="{7b43576d-b3b7-418f-b3db-bc1f1a8bd9f2}">
 		<property name="minimum">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<property name="maximum">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<relationship name="parameter">
-			<destination>{cf06cf9d-2bcf-4f84-8bd5-c1919c578144}</destination>
+			<destination>{18e5dca8-c51c-4935-9027-eec54c6c34df}</destination>
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{0363c9bd-66d7-43a1-b33f-66d9e785ebfe}">
@@ -269,15 +269,15 @@
 			<value>9.5</value>
 		</property>
 	</object>
-	<object class="ParameterCondition" id="{6c1b574e-9522-4766-b2e0-663a39d9c5b0}">
+	<object class="ParameterCondition" id="{0c5a5671-288e-4c61-9eae-0711e12686e9}">
 		<property name="minimum">
-			<value>1</value>
+			<value>0</value>
 		</property>
 		<property name="maximum">
-			<value>1</value>
+			<value>0</value>
 		</property>
 		<relationship name="parameter">
-			<destination>{b1467b4c-c9ff-409b-9833-1afea6174a16}</destination>
+			<destination>{18e5dca8-c51c-4935-9027-eec54c6c34df}</destination>
 		</relationship>
 	</object>
 	<object class="FadeCurve" id="{4c0e08e5-ca45-4f08-ba7e-0e9710cb161d}">
