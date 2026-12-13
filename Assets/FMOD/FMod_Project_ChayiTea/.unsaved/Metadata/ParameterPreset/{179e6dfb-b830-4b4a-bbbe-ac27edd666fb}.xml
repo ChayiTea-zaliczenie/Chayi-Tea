@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{179e6dfb-b830-4b4a-bbbe-ac27edd666fb}">
+		<property name="name">
+			<value>dishes</value>
+		</property>
+		<relationship name="folder">
+			<destination>{208bf514-6b95-4678-a8f9-11a22d1cdcee}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{18e5dca8-c51c-4935-9027-eec54c6c34df}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{18e5dca8-c51c-4935-9027-eec54c6c34df}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>sliding</value>
+			<value>mixing</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
